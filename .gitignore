@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+*.sqlite*
+*.db
+logs/
+*.log
+.env*
+runtime.json
+*.pem
+*.key
+handoff-check*.json
+*.tsbuildinfo
