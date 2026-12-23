@@ -27,10 +27,6 @@ cd "/Users/rxm/Desktop/gzs Term 1/NLP/TagSoul  FP/project"
 ./start-demo.sh
 ```
 
-浏览器会打开 **http://127.0.0.1:4173**。
-
-后端在 `127.0.0.1:8000`（同时监听 Tailscale `100.121.252.16:8000`）；Mac 通过 SSH 隧道调用 5090 上的 `qwen3-vl:4b-instruct`。
-
 ## 先看什么
 
 - 首页 →「让小鬼帮我挑」→ 输入「自然一点的银色耳钉，120 元以内」；
