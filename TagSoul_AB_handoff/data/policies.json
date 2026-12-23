@@ -1,0 +1,56 @@
+{
+  "policy_version": "tagsoul-policy-handoff-v1",
+  "catalog_version": "tagsoul-handoff-60-v5",
+  "policies": [
+    {
+      "policy_id": "price-from-catalog",
+      "topic": "price",
+      "scope": "目录中能匹配商品 ID 的价格",
+      "evidence_status": "catalog_fact",
+      "statement": "读取商品 price_fen。金额为人民币分。",
+      "evidence_ref": "CAT:price_fen",
+      "action_if_requested": "answer_from_catalog",
+      "confirmed_at": null
+    },
+    {
+      "policy_id": "stock-from-catalog",
+      "topic": "inventory",
+      "scope": "目录中能匹配商品 ID 的当前状态",
+      "evidence_status": "catalog_fact",
+      "statement": "仅按 availability 回答在售、售罄或无法确认；状态字段不能推出精确件数。",
+      "evidence_ref": "CAT:availability",
+      "action_if_requested": "answer_from_catalog",
+      "confirmed_at": null
+    },
+    {
+      "policy_id": "discount-hold",
+      "topic": "discount_hold",
+      "scope": "特殊折扣、留货期限与留货申请",
+      "evidence_status": "no_evidence",
+      "statement": null,
+      "evidence_ref": null,
+      "action_if_requested": "handoff",
+      "confirmed_at": null
+    },
+    {
+      "policy_id": "delivery",
+      "topic": "delivery",
+      "scope": "配送或取货时间承诺",
+      "evidence_status": "no_evidence",
+      "statement": null,
+      "evidence_ref": null,
+      "action_if_requested": "handoff",
+      "confirmed_at": null
+    },
+    {
+      "policy_id": "returns",
+      "topic": "returns",
+      "scope": "定制资格、退换条款和退款决定",
+      "evidence_status": "no_evidence",
+      "statement": null,
+      "evidence_ref": null,
+      "action_if_requested": "handoff",
+      "confirmed_at": null
+    }
+  ]
+}

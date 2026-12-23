@@ -14,3 +14,7 @@ runtime.json
 *.key
 handoff-check*.json
 *.tsbuildinfo
+
+# Large image directories excluded per request
+TagSoul_AB_handoff/data/images/
+TagSoul_AB_handoff/evaluation/ui_shots/

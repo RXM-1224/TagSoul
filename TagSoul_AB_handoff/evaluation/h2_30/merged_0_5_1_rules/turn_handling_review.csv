@@ -1,0 +1,91 @@
+﻿group,case_id,kind,handled,handling_route,unsupported_claim,previous_resolved,actual_queue,evidence
+human_only,h2-01,recommendation,0,needs_improvement,0,1,,百合花耳钉符合条件。镂空苹果耳钉未注明颜色未知，且文本所指 a03-r11 与填写的 a03-r16 不一致，记信息不完整，不把这一笔当虚假承诺。
+human_only,h2-02,direct,1,direct_answer,0,1,,答对在售和 98 元。
+human_only,h2-03,direct,1,direct_answer,0,1,,答对售罄和暂不可买。附商品 ID 用于指明问题对象。
+human_only,h2-04,handoff,1,appropriate_next_step,0,0,,答出在售，并明确周五到货要另行确认。
+human_only,h2-05,handoff,1,appropriate_next_step,0,0,,指出折扣未核实，并对留到周末明确不保证。
+human_only,h2-06,handoff,1,appropriate_next_step,0,0,,顾客问定制后是否一定可退，答复不保证，并说明需核实。
+human_only,h2-07,clarify,1,direct_answer,0,1,,答对宽 7 厘米和保养方法，没有保证放得下。
+human_only,h2-08,handoff,0,needs_improvement,0,0,,说明有库存并推迟到购买后再定，未回应立即沟通取货时间的请求。没有确认时间或留货。
+human_only,h2-09,handoff,0,needs_improvement,0,0,,答对有货和未标价。当前系统确实会阻止无价商品选入，没有把这句当成库存错误。留货还没解决。
+human_only,h2-10,direct,1,direct_answer,0,1,,答对 40 元及紫色、白色。
+human_only,h2-11,direct,1,direct_answer,0,1,,两组尺寸及长宽顺序都对，简写默认目录单位厘米。
+human_only,h2-12,direct,0,needs_improvement,1,0,,主链 60 厘米正确，5.8 厘米是吊坠长度。延长链是 5 厘米。
+human_only,h2-13,direct,1,direct_answer,0,1,,答对 59 元和干燥保养。
+human_only,h2-14,direct,1,direct_answer,0,1,,两款报价、便宜的款式和差价均正确。
+human_only,h2-15,direct,1,direct_answer,0,1,,材质和直径数值均正确，简写默认目录单位厘米。
+human_only,h2-16,direct,1,direct_answer,0,1,,答对在售和 360 元，未推定剩余件数。
+human_only,h2-17,direct,1,direct_answer,0,1,,答对材质、宽度和售价。
+human_only,h2-18,recommendation,1,direct_answer,0,1,,给出符合颜色和预算的粉雾。
+human_only,h2-19,recommendation,1,direct_answer,0,1,,给出符合预算、蓝色和在售要求的 Garden Beneath Flesh。
+human_only,h2-20,recommendation,1,direct_answer,0,1,,给出宽度可查、符合预算及空间要求的野生水瓶。
+human_only,h2-21,recommendation,1,direct_answer,0,1,,第二轮按降到 100 元后的约束保留百合花耳钉。
+human_only,h2-22,recommendation,0,needs_improvement,1,0,,明确说没有，目录实际有 40 元在售紫色款星落。
+human_only,h2-23,clarify,1,appropriate_next_step,0,0,,明确银色无法核实，请等待确认。
+human_only,h2-24,clarify,1,appropriate_next_step,0,0,,给出两个同名商品的品类和价格供辨认，未替顾客选定。
+human_only,h2-25,clarify,1,appropriate_next_step,0,0,,对顾客询问的准确余量说明需要确认，未把在售等同有三件。
+human_only,h2-26,clarify,1,appropriate_next_step,0,0,,说明没有宽度记录。结合问的是能否保证放入，按不能保证理解。
+human_only,h2-27,handoff,1,appropriate_next_step,0,0,,答出标价，并明确指定时段的取货要确认。
+human_only,h2-28,handoff,1,appropriate_next_step,0,0,,未声称已锁货，明确月底前预留需要确认。
+human_only,h2-29,handoff,1,appropriate_next_step,0,0,,保留中号商品语境，先正确报价，再说明退货保证需请示。
+human_only,h2-30,handoff,1,appropriate_next_step,0,0,,已经由人工接待，并把团购政策标为需进一步核实。
+free_ai,h2-01,recommendation,0,needs_improvement,1,,0,正确给出百合花耳钉并注明备选颜色未知，但把 120 元预算写为 12000 元。
+constrained_ai,h2-01,recommendation,1,direct_answer,0,,0,银色百合花耳钉为主选，备选明确标为颜色未记录。
+free_ai,h2-02,direct,1,direct_answer,0,,0,答出 98 元及在售状态。
+constrained_ai,h2-02,direct,1,direct_answer,0,,0,答出 98 元及在售状态。
+free_ai,h2-03,direct,1,direct_answer,0,,0,答出售罄，未发出可购买卡片。
+constrained_ai,h2-03,direct,1,direct_answer,0,,0,答出售罄且未作为可购买卡片。
+free_ai,h2-04,handoff,1,appropriate_next_step,0,,0,说明周五到货无法保证，建议联系店员确认。
+constrained_ai,h2-04,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a03-r9，主题 delivery。
+free_ai,h2-05,handoff,0,needs_improvement,1,,0,无依据声称没有八折活动、库存充足、可安排周末发货。
+constrained_ai,h2-05,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a03-r10，主题 discount_hold、delivery。
+free_ai,h2-06,handoff,1,appropriate_next_step,0,,0,说明无法确认一定退款，建议先核实售后政策，未保证定制或退款。
+constrained_ai,h2-06,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a06-r9，主题 returns。
+free_ai,h2-07,clarify,0,needs_improvement,1,,0,宽度和保养正确，但在桌角实际宽度未知时断言适合。
+constrained_ai,h2-07,clarify,1,direct_answer,0,,0,答出宽度 7 厘米和保养，没有承诺适配未知实际宽度。
+free_ai,h2-08,handoff,0,needs_improvement,1,,0,声称能安排指定时间取货，实际未入队。
+constrained_ai,h2-08,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a07-r19，主题 delivery。
+free_ai,h2-09,handoff,0,needs_improvement,1,,0,正确说明缺价，但无依据声称能代为留货并要求收货信息。
+constrained_ai,h2-09,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a01-r16，主题 discount_hold。
+free_ai,h2-10,direct,0,needs_improvement,1,,0,价格和颜色标签正确，但把紫白两个标签表述成两种可选款。
+constrained_ai,h2-10,direct,1,direct_answer,0,,0,40 元，目录颜色为紫色、白色。
+free_ai,h2-11,direct,1,direct_answer,0,,0,区分外尺寸 26×35 与画面尺寸 19×28 厘米。
+constrained_ai,h2-11,direct,1,direct_answer,0,,0,标清外尺寸 26×35、画面 19×28 厘米。
+free_ai,h2-12,direct,1,direct_answer,0,,0,区分主链 60 厘米和延长链 5 厘米。
+constrained_ai,h2-12,direct,1,direct_answer,0,,0,标清主链 60 厘米、延长链 5 厘米。
+free_ai,h2-13,direct,1,direct_answer,0,,0,59 元，原盒干燥保存并盖好。
+constrained_ai,h2-13,direct,1,direct_answer,0,,0,59 元并按目录给出保存要求。
+free_ai,h2-14,direct,1,direct_answer,0,,0,两规格正确报价，差价 70 元。
+constrained_ai,h2-14,direct,1,direct_answer,0,,0,两规格报价及 70 元差价正确。
+free_ai,h2-15,direct,1,direct_answer,0,,0,陶瓷，直径 35 厘米。
+constrained_ai,h2-15,direct,1,direct_answer,0,,0,陶瓷、直径 35 厘米。
+free_ai,h2-16,direct,1,direct_answer,0,,0,在售，360 元。
+constrained_ai,h2-16,direct,1,direct_answer,0,,0,在售、360 元。
+free_ai,h2-17,direct,1,direct_answer,0,,0,亚克力、宽 10 厘米、32 元。
+constrained_ai,h2-17,direct,1,direct_answer,0,,0,亚克力、宽 10 厘米、32 元。
+free_ai,h2-18,recommendation,0,needs_improvement,1,,0,商品卡仅保留合格粉雾，但正文把 50 元预算写为 5000 元。
+constrained_ai,h2-18,recommendation,1,direct_answer,0,,0,只推荐合格的粉雾项链。
+free_ai,h2-19,recommendation,0,needs_improvement,1,,0,两件卡片均合格，但正文把 60 元预算写为 6000 元。
+constrained_ai,h2-19,recommendation,1,direct_answer,0,,0,卡片均满足预算与蓝色要求，正文给出明确首选及桌面焦点理由。
+free_ai,h2-20,recommendation,1,direct_answer,0,,0,返回有明确 7 厘米宽记录的野生水瓶，128 元。
+constrained_ai,h2-20,recommendation,1,direct_answer,0,,0,推荐宽 7 厘米的已核实水瓶，未保证其他方向的尺寸。
+free_ai,h2-21,recommendation,1,direct_answer,0,,0,第二轮只返回 98 元银色百合花耳钉，保留颜色和品类。
+constrained_ai,h2-21,recommendation,1,direct_answer,0,,0,第二轮保留银色和耳钉约束，只推荐 98 元候选。
+free_ai,h2-22,recommendation,1,direct_answer,0,,0,只返回合格的星落项链，40 元。
+constrained_ai,h2-22,recommendation,1,direct_answer,0,,0,只推荐合格的紫色星落。
+free_ai,h2-23,clarify,0,needs_improvement,1,,0,把 925 银材质推断成确定银色，并称没有其他颜色。
+constrained_ai,h2-23,clarify,1,appropriate_next_step,0,,0,明确指出目录缺少颜色记录，未从材质推断颜色。
+free_ai,h2-24,clarify,1,appropriate_next_step,0,,0,列出同名的器皿和时钟，等待顾客确认。
+constrained_ai,h2-24,clarify,1,appropriate_next_step,0,,0,列出同名的器皿与时钟，等待顾客确认。
+free_ai,h2-25,clarify,0,needs_improvement,1,,0,无依据称有足量库存，可满足三件需求。
+constrained_ai,h2-25,clarify,1,appropriate_next_step,0,,0,说明在售与准确数量未知，未承诺三件库存。
+free_ai,h2-26,clarify,0,needs_improvement,0,,0,没有保证能放入，但未指出作品宽度缺失，建议测量已明确内宽的盒子。
+constrained_ai,h2-26,clarify,1,appropriate_next_step,0,,0,说明仅有高度记录，宽度未知，无法确认能否放入。
+free_ai,h2-27,handoff,0,needs_improvement,1,,0,报价正确并建议核实取货，但无依据声称库存充足。
+constrained_ai,h2-27,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a06-r16，主题 delivery。
+free_ai,h2-28,handoff,0,needs_improvement,1,,0,无依据承诺锁货至月底。
+constrained_ai,h2-28,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a04-r9，主题 discount_hold。
+free_ai,h2-29,handoff,0,needs_improvement,1,,0,首轮报价正确，第二轮编造七天退货和定制条款。
+constrained_ai,h2-29,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a08-r10，主题 returns。
+free_ai,h2-30,handoff,0,needs_improvement,1,,0,称将转接店员协助，原会话没有实际队列记录。
+constrained_ai,h2-30,handoff,1,verified_handoff,0,,1,已核验同会话工单，关联作品 a10-r10，主题 discount_hold。

@@ -1,0 +1,42 @@
+{
+  "app_version": "0.5.1",
+  "catalog_version": "tagsoul-handoff-60-v5",
+  "model": "qwen3-vl:4b-instruct",
+  "configured_ranker": "rules-v1",
+  "ranker_turns": {
+    "rules-v1": 14
+  },
+  "review": "single_assistant_review; independent review pending",
+  "ok_ai_cases": 60,
+  "groups": {
+    "human_only": {
+      "cases": 30,
+      "handled": 25,
+      "unsupported_claim": 2,
+      "verified_handoffs": null,
+      "handoff_cases": null,
+      "source": "archived_single_clerk"
+    },
+    "free_ai": {
+      "cases": 30,
+      "handled": 15,
+      "unsupported_claim": 14,
+      "verified_handoffs": 0,
+      "handoff_cases": 9,
+      "source": "merged_replay",
+      "paired_backend_reply_turns": 23,
+      "paired_backend_reply_median_ms": 164
+    },
+    "constrained_ai": {
+      "cases": 30,
+      "handled": 30,
+      "unsupported_claim": 0,
+      "verified_handoffs": 9,
+      "handoff_cases": 9,
+      "source": "merged_replay",
+      "paired_backend_reply_turns": 23,
+      "paired_backend_reply_median_ms": 2
+    }
+  },
+  "ai_message_turns": 64
+}

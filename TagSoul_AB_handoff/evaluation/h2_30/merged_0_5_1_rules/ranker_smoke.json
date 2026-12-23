@@ -1,0 +1,64 @@
+{
+  "bge": {
+    "advertised_ranker": "bge-m3-tagsoul-handoff-60-v5-790764642607",
+    "actual_ranker": "bge-m3-tagsoul-handoff-60-v5-790764642607",
+    "fallback_reason": null,
+    "profile": {
+      "budget_max_fen": 5000,
+      "categories": [
+        "necklace"
+      ],
+      "excluded_categories": [],
+      "excluded_wearing_types": [],
+      "required_wearing_types": [],
+      "excluded_materials": [],
+      "max_width_cm": null,
+      "max_dimensions_cm": {},
+      "required_colors": [
+        "粉色"
+      ],
+      "styles": [],
+      "colors": [
+        "pink",
+        "粉色"
+      ],
+      "materials": [],
+      "shapes": [],
+      "finishes": []
+    },
+    "product_ids": [
+      "a04-r10"
+    ]
+  },
+  "learned_synthetic": {
+    "advertised_ranker": "logreg-synthetic-v1",
+    "actual_ranker": "logreg-synthetic-v1",
+    "fallback_reason": null,
+    "profile": {
+      "budget_max_fen": 5000,
+      "categories": [
+        "necklace"
+      ],
+      "excluded_categories": [],
+      "excluded_wearing_types": [],
+      "required_wearing_types": [],
+      "excluded_materials": [],
+      "max_width_cm": null,
+      "max_dimensions_cm": {},
+      "required_colors": [
+        "粉色"
+      ],
+      "styles": [],
+      "colors": [
+        "pink",
+        "粉色"
+      ],
+      "materials": [],
+      "shapes": [],
+      "finishes": []
+    },
+    "product_ids": [
+      "a04-r10"
+    ]
+  }
+}

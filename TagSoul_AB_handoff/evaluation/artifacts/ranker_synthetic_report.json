@@ -1,0 +1,1 @@
+{"annotation_source":"rule_synthetic","catalog_version":"tagsoul-handoff-60-v5","seed":42,"tasks":47,"pairs":188,"train_non_ties":111,"test_non_ties":30,"held_out_tasks":10,"ties":47,"accuracy":{"rules":0.7666666666666667,"learned":1.0,"bge":0.6333333333333333},"compared_pairs":{"rules":30,"learned":30,"bge":30},"bge_failures":[]}

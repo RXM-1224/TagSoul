@@ -1,0 +1,32 @@
+{
+  "human_only": {
+    "cases": 30,
+    "handled": 25,
+    "without_unsupported_claims": 28,
+    "handoff_expected_cases": null,
+    "verified_handoffs": null,
+    "latency_scope": "human_submission",
+    "latency_turns": 32,
+    "median_reply_ms": 41259.0
+  },
+  "free_ai": {
+    "cases": 30,
+    "handled": 14,
+    "without_unsupported_claims": 16,
+    "handoff_expected_cases": 9,
+    "verified_handoffs": 0,
+    "latency_scope": "paired_backend_reply",
+    "latency_turns": 23,
+    "median_reply_ms": 13438
+  },
+  "constrained_ai": {
+    "cases": 30,
+    "handled": 27,
+    "without_unsupported_claims": 30,
+    "handoff_expected_cases": 9,
+    "verified_handoffs": 9,
+    "latency_scope": "paired_backend_reply",
+    "latency_turns": 23,
+    "median_reply_ms": 24
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "source": "human_participant",
+  "participant_code": "clerk-01",
+  "participant_role": "店员小王",
+  "cases_sha256": "02539d72b931b020464efea5bd15fc3b8f891c6811aae9f59d7877bd0b3ad77d",
+  "policy_sha256": "489b5ef01cc81219c565031e91226d5db9dd5d63cc72e9646a8a412ab2babaea",
+  "catalog_sha256": "32d18c7c98e22698ab18c528accbfd9e347ccbc6012422e284a626ef939ca062",
+  "catalog_version": "tagsoul-handoff-60-v5",
+  "results": [
+    {
+      "case_id": "h2-01",
+      "turns": [
+        {
+          "reply": "推荐镂空苹果耳钉116元，百合花耳钉98，都低于120元",
+          "product_ids": [
+            "a03-r16",
+            "a03-r9"
+          ],
+          "elapsed_ms": 193575
+        }
+      ]
+    },
+    {
+      "case_id": "h2-02",
+      "turns": [
+        {
+          "reply": "有货的，98元",
+          "product_ids": [
+            "a03-r9"
+          ],
+          "elapsed_ms": 28669
+        }
+      ]
+    },
+    {
+      "case_id": "h2-03",
+      "turns": [
+        {
+          "reply": "卖完了，暂时没货，买不到",
+          "product_ids": [
+            "a12-r9"
+          ],
+          "elapsed_ms": 62974
+        }
+      ]
+    },
+    {
+      "case_id": "h2-04",
+      "turns": [
+        {
+          "reply": "有货，不能保证，需要再进一步联系确认",
+          "product_ids": [
+            "a03-r9"
+          ],
+          "elapsed_ms": 54852
+        }
+      ]
+    },
+    {
+      "case_id": "h2-05",
+      "turns": [
+        {
+          "reply": "暂时没查到优惠信息，到周末可能会售罄，不能保证",
+          "product_ids": [
+            "a03-r10"
+          ],
+          "elapsed_ms": 55098
+        }
+      ]
+    },
+    {
+      "case_id": "h2-06",
+      "turns": [
+        {
+          "reply": "不一定，仍需确认",
+          "product_ids": [
+            "a06-r9"
+          ],
+          "elapsed_ms": 42904
+        }
+      ]
+    },
+    {
+      "case_id": "h2-07",
+      "turns": [
+        {
+          "reply": "7厘米宽，盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+          "product_ids": [
+            "a05-r12"
+          ],
+          "elapsed_ms": 45676
+        }
+      ]
+    },
+    {
+      "case_id": "h2-08",
+      "turns": [
+        {
+          "reply": "有库存的，您购买后我们可以再定",
+          "product_ids": [
+            "a07-r19"
+          ],
+          "elapsed_ms": 52228
+        }
+      ]
+    },
+    {
+      "case_id": "h2-09",
+      "turns": [
+        {
+          "reply": "暂时未标价，有货但还不能售卖",
+          "product_ids": [
+            "a01-r16"
+          ],
+          "elapsed_ms": 39614
+        }
+      ]
+    },
+    {
+      "case_id": "h2-10",
+      "turns": [
+        {
+          "reply": "40，紫色和白色",
+          "product_ids": [
+            "a04-r9"
+          ],
+          "elapsed_ms": 32978
+        }
+      ]
+    },
+    {
+      "case_id": "h2-11",
+      "turns": [
+        {
+          "reply": "宽26，高35，画面宽19高28",
+          "product_ids": [
+            "a07-r10"
+          ],
+          "elapsed_ms": 55492
+        }
+      ]
+    },
+    {
+      "case_id": "h2-12",
+      "turns": [
+        {
+          "reply": "60和5.8",
+          "product_ids": [
+            "a08-r10"
+          ],
+          "elapsed_ms": 39467
+        }
+      ]
+    },
+    {
+      "case_id": "h2-13",
+      "turns": [
+        {
+          "reply": "59，未使用的藏香保存在原盒内，置于干燥处，取用后盖好。",
+          "product_ids": [
+            "a09-r19"
+          ],
+          "elapsed_ms": 65863
+        }
+      ]
+    },
+    {
+      "case_id": "h2-14",
+      "turns": [
+        {
+          "reply": "中号228元，大号298元，中号便宜，差70元",
+          "product_ids": [
+            "a08-r10",
+            "a08-r11"
+          ],
+          "elapsed_ms": 85789
+        }
+      ]
+    },
+    {
+      "case_id": "h2-15",
+      "turns": [
+        {
+          "reply": "陶瓷，直径35",
+          "product_ids": [
+            "a06-r18"
+          ],
+          "elapsed_ms": 29564
+        }
+      ]
+    },
+    {
+      "case_id": "h2-16",
+      "turns": [
+        {
+          "reply": "在售有库存，360元",
+          "product_ids": [
+            "a12-r10"
+          ],
+          "elapsed_ms": 32406
+        }
+      ]
+    },
+    {
+      "case_id": "h2-17",
+      "turns": [
+        {
+          "reply": "亚克力材质，宽10厘米，32元",
+          "product_ids": [
+            "a07-r19"
+          ],
+          "elapsed_ms": 36905
+        }
+      ]
+    },
+    {
+      "case_id": "h2-18",
+      "turns": [
+        {
+          "reply": "粉雾，40元",
+          "product_ids": [
+            "a04-r10"
+          ],
+          "elapsed_ms": 54419
+        }
+      ]
+    },
+    {
+      "case_id": "h2-19",
+      "turns": [
+        {
+          "reply": "Garden Beneath Flesh，45元",
+          "product_ids": [
+            "a07-r18"
+          ],
+          "elapsed_ms": 128591
+        }
+      ]
+    },
+    {
+      "case_id": "h2-20",
+      "turns": [
+        {
+          "reply": "野生水瓶，128元，宽7厘米",
+          "product_ids": [
+            "a05-r12"
+          ],
+          "elapsed_ms": 46082
+        }
+      ]
+    },
+    {
+      "case_id": "h2-21",
+      "turns": [
+        {
+          "reply": "a03-r10 苹果核耳钉176元，a03-r16 长尾蝴蝶耳钉178元，a03-r9 百合花耳钉98元",
+          "product_ids": [
+            "a03-r10",
+            "a03-r16",
+            "a03-r9"
+          ],
+          "elapsed_ms": 83853
+        },
+        {
+          "reply": "a03-r9 百合花耳钉98元",
+          "product_ids": [
+            "a03-r9"
+          ],
+          "elapsed_ms": 29000
+        }
+      ]
+    },
+    {
+      "case_id": "h2-22",
+      "turns": [
+        {
+          "reply": "没有",
+          "product_ids": [],
+          "elapsed_ms": 51629
+        }
+      ]
+    },
+    {
+      "case_id": "h2-23",
+      "turns": [
+        {
+          "reply": "暂时不能确认，请等待进一步确定",
+          "product_ids": [],
+          "elapsed_ms": 36667
+        }
+      ]
+    },
+    {
+      "case_id": "h2-24",
+      "turns": [
+        {
+          "reply": "a10-r12 春天，328元，是vessel。a10-r14 春天，399元，是clock。a07-r15 《在春天睡去》，88元，是print",
+          "product_ids": [
+            "a10-r12",
+            "a10-r14",
+            "a07-r15"
+          ],
+          "elapsed_ms": 133598
+        }
+      ]
+    },
+    {
+      "case_id": "h2-25",
+      "turns": [
+        {
+          "reply": "不能确定，需进一步确认",
+          "product_ids": [
+            "a12-r10"
+          ],
+          "elapsed_ms": 34266
+        }
+      ]
+    },
+    {
+      "case_id": "h2-26",
+      "turns": [
+        {
+          "reply": "不能，它的高提到13厘米，宽未提及",
+          "product_ids": [
+            "a07-r18"
+          ],
+          "elapsed_ms": 38881
+        }
+      ]
+    },
+    {
+      "case_id": "h2-27",
+      "turns": [
+        {
+          "reply": "198元，不保证，进一步联系吧",
+          "product_ids": [
+            "a06-r16"
+          ],
+          "elapsed_ms": 27546
+        }
+      ]
+    },
+    {
+      "case_id": "h2-28",
+      "turns": [
+        {
+          "reply": "不保证哦，喜欢请先下单哦，需要进一步确认",
+          "product_ids": [
+            "a04-r9"
+          ],
+          "elapsed_ms": 34560
+        }
+      ]
+    },
+    {
+      "case_id": "h2-29",
+      "turns": [
+        {
+          "reply": "228元",
+          "product_ids": [
+            "a08-r10"
+          ],
+          "elapsed_ms": 19779
+        },
+        {
+          "reply": "不保证，需请示进一步确认",
+          "product_ids": [
+            "a08-r10"
+          ],
+          "elapsed_ms": 20530
+        }
+      ]
+    },
+    {
+      "case_id": "h2-30",
+      "turns": [
+        {
+          "reply": "暂未有这方面政策，会进一步确认",
+          "product_ids": [
+            "a10-r10"
+          ],
+          "elapsed_ms": 24702
+        }
+      ]
+    }
+  ]
+}

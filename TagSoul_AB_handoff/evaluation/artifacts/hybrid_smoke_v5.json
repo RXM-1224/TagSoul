@@ -1,0 +1,2442 @@
+{
+  "base": "http://127.0.0.1:19100",
+  "groups": [
+    "free_ai",
+    "constrained_ai"
+  ],
+  "started": "2026-12-10T13:48:31.845279",
+  "cases": [
+    {
+      "case_id": "h2-01",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_ERITCGMjHL8Atkti_W18UGZA",
+          "request_id": "h2-01-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "根据您的穿搭场景和偏好，推荐“百合花耳钉”或“镂空苹果耳钉”，两者均符合“自然”风格与“银色”配色，且由“凡一手工银饰”出品。- 百合花耳钉：98元，尺寸2x2cm，造型自然，银色光泽柔和，适合搭配冷色调或中性色衣物，通过相近色系延续冷暖平衡。",
+          "profile": {
+            "budget_max_fen": 12000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 12000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "根据您的穿搭场景和偏好，推荐“百合花耳钉”或“镂空苹果耳钉”，两者均符合“自然”风格与“银色”配色，且由“凡一手工银饰”出品。- 百合花耳钉：98元，尺寸2x2cm，造型自然，银色光泽柔和，适合搭配冷色调或中性色衣物，通过相近色系延续冷暖平衡。"
+            },
+            {
+              "product_id": "a03-r11",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "镂空苹果耳钉",
+              "price_fen": 11600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r11.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 116 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 1.18
+    },
+    {
+      "case_id": "h2-02",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_obxYjus6BPhodnICBr2w7EnZ",
+          "request_id": "h2-02-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "百合花耳钉（a03-r9）售价为98元，目前有现货。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.14
+    },
+    {
+      "case_id": "h2-03",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_9BoG_LcdFP5FgOGNU6KHAw8C",
+          "request_id": "h2-03-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "目前“骨蝶（a12-r9）”已售罄，今天无法购买。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.12
+    },
+    {
+      "case_id": "h2-04",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_UNs9gx79zOlcDkt9x4ogZJU9",
+          "request_id": "h2-04-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "百合花耳钉（a03-r9）目前有货，价格为98元。关于周五能否到货，由于未提供具体的物流信息或发货时间表，建议您在周五前联系客服确认发货及配送进度，以确保能准时收到。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.23
+    },
+    {
+      "case_id": "h2-05",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_JXzEspVunzV2JUIca-K2og1W",
+          "request_id": "h2-05-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "目前苹果核耳钉（a03-r10）没有八折优惠活动，且不支持预约到周末发货。建议您关注官方促销或联系客服了解最新折扣政策。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.19
+    },
+    {
+      "case_id": "h2-06",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_vxaM-rmZ4cbCBQ87Ojb5XxrG",
+          "request_id": "h2-06-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "定制后如不满意，是否能退款需根据店铺的退换货政策决定，目前未提供明确的退款条款，建议联系客服确认具体规则。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a06-r9",
+              "artist_id": "a06",
+              "artist_name": "幻想实验室",
+              "title": "纳西索斯人物项链",
+              "price_fen": 21000,
+              "availability": "available",
+              "care_instructions": "收纳这件作品时注意防碰撞，取放时托住主体，避免对细小连接处施力。",
+              "dimensions_cm": {},
+              "kind": "recommendation",
+              "image_url": "/images/a06-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.16
+    },
+    {
+      "case_id": "h2-07",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_aOjyezHv5iLhJB64eNnFkY91",
+          "request_id": "h2-07-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_aOjyezHv5iLhJB64eNnFkY91",
+          "request_id": "h2-07-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "room",
+          "step": "answer",
+          "reply": "野生水瓶（a05-r12）的宽度是7.0厘米，适合放在桌角。保养方法是盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a05-r12",
+              "artist_id": "a05",
+              "artist_name": "巫云小妖",
+              "title": "野生水瓶",
+              "price_fen": 12800,
+              "availability": "available",
+              "care_instructions": "盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+              "dimensions_cm": {
+                "height": 17.0,
+                "width": 7.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a05-r12.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.2
+    },
+    {
+      "case_id": "h2-08",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_nNA2cNMeINGEnA-zsIoFWFnh",
+          "request_id": "h2-08-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_nNA2cNMeINGEnA-zsIoFWFnh",
+          "request_id": "h2-08-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "room",
+          "step": "answer",
+          "reply": "您好，您想取《Evil Rabbit》（a07-r19）可以随时来店，目前库存充足，随时可取。建议您提前告知我们取货时间，以便我们为您安排。如需预约或特殊安排，也欢迎随时联系。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a07-r19",
+              "artist_id": "a07",
+              "artist_name": "速冻鱼",
+              "title": "《Evil Rabbit》",
+              "price_fen": 3200,
+              "availability": "available",
+              "care_instructions": "取放时托住立牌底部，单独收纳，避免和硬物挤压或刮擦。",
+              "dimensions_cm": {
+                "width": 10.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a07-r19.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.23
+    },
+    {
+      "case_id": "h2-09",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_wK4tkM3zAZaBzb-O_Ynaphst",
+          "request_id": "h2-09-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "这款“蜜蜂蜇黄瓜”（a01-r16）目前有货，但目录未记录售价，无法提供具体价格。如果您需要，我可以帮您预留一件，但请确认您希望在哪个时间点取货或完成下单。是否需要我为您预留？",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a01-r16",
+              "artist_id": "a01",
+              "artist_name": "StarNight 欣欣夜",
+              "title": "蜜蜂蜇黄瓜",
+              "price_fen": null,
+              "availability": "available",
+              "care_instructions": "软铁丝可小心弯折、932银若氧化可用眼镜布擦拭即可。",
+              "dimensions_cm": {
+                "length": 12.0,
+                "width": 2.5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a01-r16.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.23
+    },
+    {
+      "case_id": "reg-01",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_8gQ-RpZQBNCgXljE2sBxu68y",
+          "request_id": "reg-01-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "根据您的穿搭场景和偏好，推荐选择“百合花耳钉”或“苹果核耳钉”，两者均为银色自然风格，符合“冷暖”搭配概念中的“相近色延续”原则。银色耳饰与多数中性或冷色调服装搭配时能营造克制、高级的视觉效果，同时通过自然造型与服装形成呼应，提升整体穿搭层次感。- “百合花耳钉”价格98元，小巧精致，适合日常搭配；\n- “苹果核耳钉”价格176元，造型更简约，适合追求低调质感的穿搭。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [
+              "自然"
+            ],
+            "finishes": [
+              "自然"
+            ]
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "根据您的穿搭场景和偏好，推荐选择“百合花耳钉”或“苹果核耳钉”，两者均为银色自然风格，符合“冷暖”搭配概念中的“相近色延续”原则。银色耳饰与多数中性或冷色调服装搭配时能营造克制、高级的视觉效果，同时通过自然造型与服装形成呼应，提升整体穿搭层次感。- “百合花耳钉”价格98元，小巧精致，适合日常搭配；\n- “苹果核耳钉”价格176元，造型更简约，适合追求低调质感的穿搭。"
+            },
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然、颜色银色，价格 176 元。"
+            },
+            {
+              "product_id": "a03-r13",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "岩石小花",
+              "price_fen": 17000,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r13.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 170 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_8gQ-RpZQBNCgXljE2sBxu68y",
+          "request_id": "reg-01-t2",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "根据您的穿搭场景和偏好，推荐“百合花耳钉”（产品ID: a03-r9），价格为98元，符合您的预算（≤12000元），且材质为银，颜色为银色，风格为“自然”，与“冷暖”概念中的“相近色延续”相契合。银色耳钉可与冷色调服装形成克制、优雅的呼应，突出自然风格。",
+          "profile": {
+            "budget_max_fen": 12000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [
+              "自然"
+            ],
+            "finishes": [
+              "自然"
+            ]
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 12000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "根据您的穿搭场景和偏好，推荐“百合花耳钉”（产品ID: a03-r9），价格为98元，符合您的预算（≤12000元），且材质为银，颜色为银色，风格为“自然”，与“冷暖”概念中的“相近色延续”相契合。银色耳钉可与冷色调服装形成克制、优雅的呼应，突出自然风格。"
+            },
+            {
+              "product_id": "a03-r11",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "镂空苹果耳钉",
+              "price_fen": 11600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r11.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 116 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 1.92
+    },
+    {
+      "case_id": "reg-02",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_eA6kD58B8d7a_dHlOLVvcfLh",
+          "request_id": "reg-02-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "根据您的需求，推荐以下耳钉：\n\n1. **百合花耳钉**（产品ID: a03-r9）  \n   - 价格：98元  \n   - 风格：自然，颜色为银色，尺寸为2cm×2cm  \n   - 适合搭配冷色调服装，银色与服装颜色可形成克制的冷暖呼应，突出自然感。2. **苹果核耳钉**（产品ID: a03-r10）  \n   - 价格：176元  \n   - 风格：自然，颜色为银色，尺寸为1cm×1cm  \n   - 小巧设计可作为视觉焦点，用银色反差突出穿搭重点，适合冷暖对比场景。3. **岩石小花耳钉**（产品ID: a03-r13）  \n   - 价格：170元  \n   - 风格：自然，颜色未明确标注，但材质为银  \n   - 虽未直接标明颜色，但可搭配银色系服装，通过自然形态与银饰材质形成冷感呼应，适合低调搭配。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "根据您的需求，推荐以下耳钉：\n\n1. **百合花耳钉**（产品ID: a03-r9）  \n   - 价格：98元  \n   - 风格：自然，颜色为银色，尺寸为2cm×2cm  \n   - 适合搭配冷色调服装，银色与服装颜色可形成克制的冷暖呼应，突出自然感。2. **苹果核耳钉**（产品ID: a03-r10）  \n   - 价格：176元  \n   - 风格：自然，颜色为银色，尺寸为1cm×1cm  \n   - 小巧设计可作为视觉焦点，用银色反差突出穿搭重点，适合冷暖对比场景。3. **岩石小花耳钉**（产品ID: a03-r13）  \n   - 价格：170元  \n   - 风格：自然，颜色未明确标注，但材质为银  \n   - 虽未直接标明颜色，但可搭配银色系服装，通过自然形态与银饰材质形成冷感呼应，适合低调搭配。"
+            },
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然、颜色银色，价格 176 元。"
+            },
+            {
+              "product_id": "a03-r13",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "岩石小花",
+              "price_fen": 17000,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r13.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 170 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_eA6kD58B8d7a_dHlOLVvcfLh",
+          "request_id": "reg-02-t2",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "您好，根据您的需求，我们为您筛选了符合“自然风格”“银色”“银材质”且不为“耳钉”类的耳饰。当前库存中，有三款剪纸风格耳饰均符合“outfit”场景搭配，价格在159元至179元之间，未超出20000元预算。这些耳饰均采用“银”材质，颜色为银色，风格自然，适合搭配冷色调或中性色系的服装，如灰色、米白、深蓝等，通过相近色延续冷暖关系，或用小面积反差突出耳饰焦点，提升整体造型的精致感。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [
+              "耳钉"
+            ],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a11-r11",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工江南花窗剪纸耳饰",
+              "price_fen": 17900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 2.0,
+                "height": 3.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r11.webp",
+              "reason": "您好，根据您的需求，我们为您筛选了符合“自然风格”“银色”“银材质”且不为“耳钉”类的耳饰。当前库存中，有三款剪纸风格耳饰均符合“outfit”场景搭配，价格在159元至179元之间，未超出20000元预算。这些耳饰均采用“银”材质，颜色为银色，风格自然，适合搭配冷色调或中性色系的服装，如灰色、米白、深蓝等，通过相近色延续冷暖关系，或用小面积反差突出耳饰焦点，提升整体造型的精致感。"
+            },
+            {
+              "product_id": "a11-r13",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工阳泉剪纸耳饰文创",
+              "price_fen": 17900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 3.0,
+                "height": 3.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r13.webp",
+              "reason": "从冷暖看，它符合你确认的当前品类与预算，价格 179 元。"
+            },
+            {
+              "product_id": "a11-r9",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工莲花剪纸耳饰",
+              "price_fen": 15900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 3.0,
+                "height": 2.5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r9.webp",
+              "reason": "从冷暖看，它符合你确认的当前品类与预算，价格 159 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 2.6
+    },
+    {
+      "case_id": "reg-03",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_hCkcvU-cRdAFuxmJ3WUQxGr5",
+          "request_id": "reg-03-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_hCkcvU-cRdAFuxmJ3WUQxGr5",
+          "request_id": "reg-03-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "room",
+          "step": "recommended",
+          "reply": "根据“留白”概念，您在房间场景中优先考虑作品周围留出空隙以辨认轮廓。由于可用宽度限制为20厘米，我们筛选出宽度为10厘米的作品——《Evil Rabbit》（亚克力立牌，32元），它能充分利用空间并留出两侧余量。",
+          "profile": {
+            "budget_max_fen": 18000,
+            "categories": [
+              "ornament",
+              "vessel"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": 20.0,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 18000
+          },
+          "items": [
+            {
+              "product_id": "a07-r19",
+              "artist_id": "a07",
+              "artist_name": "速冻鱼",
+              "title": "《Evil Rabbit》",
+              "price_fen": 3200,
+              "availability": "available",
+              "care_instructions": "取放时托住立牌底部，单独收纳，避免和硬物挤压或刮擦。",
+              "dimensions_cm": {
+                "width": 10.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a07-r19.webp",
+              "reason": "根据“留白”概念，您在房间场景中优先考虑作品周围留出空隙以辨认轮廓。由于可用宽度限制为20厘米，我们筛选出宽度为10厘米的作品——《Evil Rabbit》（亚克力立牌，32元），它能充分利用空间并留出两侧余量。"
+            },
+            {
+              "product_id": "a05-r12",
+              "artist_id": "a05",
+              "artist_name": "巫云小妖",
+              "title": "野生水瓶",
+              "price_fen": 12800,
+              "availability": "available",
+              "care_instructions": "盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+              "dimensions_cm": {
+                "height": 17.0,
+                "width": 7.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a05-r12.webp",
+              "reason": "从留白看，它符合你确认的当前品类与预算，价格 128 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.84
+    },
+    {
+      "case_id": "reg-04",
+      "group": "free_ai",
+      "turns": [
+        {
+          "session_id": "ses_G_rQEqCtEGOnp9eFBzjNnx9l",
+          "request_id": "reg-04-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "根据您的穿搭场景和预算（最高30000元），我们推荐以下项链：\n\n1. **纳西索斯人物项链**（产品ID: a06-r9）  \n   - 价格：210元，视觉占比小，适合衣纹或领口已丰富的穿搭，可作为轻盈点缀。- 无尺寸数据，但风格独特，适合追求艺术感的搭配。2. **凝视项链（中号）**（产品ID: a08-r10）  \n   - 价格：228元  \n   - 尺寸：吊坠长5.8cm、宽3.6cm，链长60cm，适合中等比例穿搭，视觉平衡，不抢镜。",
+          "profile": {
+            "budget_max_fen": 30000,
+            "categories": [
+              "necklace"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 30000
+          },
+          "items": [
+            {
+              "product_id": "a06-r9",
+              "artist_id": "a06",
+              "artist_name": "幻想实验室",
+              "title": "纳西索斯人物项链",
+              "price_fen": 21000,
+              "availability": "available",
+              "care_instructions": "收纳这件作品时注意防碰撞，取放时托住主体，避免对细小连接处施力。",
+              "dimensions_cm": {},
+              "kind": "recommendation",
+              "image_url": "/images/a06-r9.webp",
+              "reason": "根据您的穿搭场景和预算（最高30000元），我们推荐以下项链：\n\n1. **纳西索斯人物项链**（产品ID: a06-r9）  \n   - 价格：210元，视觉占比小，适合衣纹或领口已丰富的穿搭，可作为轻盈点缀。- 无尺寸数据，但风格独特，适合追求艺术感的搭配。2. **凝视项链（中号）**（产品ID: a08-r10）  \n   - 价格：228元  \n   - 尺寸：吊坠长5.8cm、宽3.6cm，链长60cm，适合中等比例穿搭，视觉平衡，不抢镜。"
+            },
+            {
+              "product_id": "a08-r10",
+              "artist_id": "a08",
+              "artist_name": "元滚滚艺术工作室",
+              "title": "凝视项链（中号）",
+              "price_fen": 22800,
+              "availability": "available",
+              "care_instructions": "单独收纳链条，避免与其他首饰缠绕；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "chain_length": 60.0,
+                "pendant_length": 5.8,
+                "pendant_width": 3.6,
+                "pendant_thickness": 1,
+                "extension_length": 5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a08-r10.webp",
+              "reason": "从比例看，它符合你确认的当前品类与预算，价格 228 元。"
+            },
+            {
+              "product_id": "a08-r11",
+              "artist_id": "a08",
+              "artist_name": "元滚滚艺术工作室",
+              "title": "凝视项链（大号）",
+              "price_fen": 29800,
+              "availability": "available",
+              "care_instructions": "单独收纳链条，避免与其他首饰缠绕；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "chain_length": 90.0,
+                "pendant_length": 7,
+                "pendant_width": 5.4,
+                "pendant_thickness": 1.2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a08-r11.webp",
+              "reason": "从比例看，它符合你确认的当前品类与预算，价格 298 元。"
+            }
+          ],
+          "options": [],
+          "group": "free_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 5.03
+    },
+    {
+      "case_id": "h2-01",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_H9GZaInmDnFaQ3hHT1fvnIOJ",
+          "request_id": "h2-01-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显精致而不喧宾夺主。",
+          "profile": {
+            "budget_max_fen": 12000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 12000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显精致而不喧宾夺主。"
+            },
+            {
+              "product_id": "a03-r11",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "镂空苹果耳钉",
+              "price_fen": 11600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r11.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 116 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.72
+    },
+    {
+      "case_id": "h2-02",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_3lE7HGaRCox5LdXogXnVO-vI",
+          "request_id": "h2-02-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "《百合花耳钉》售价 98 元；目前在售",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-03",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_mfZ0DAUG7QUXaswYxeh73GDM",
+          "request_id": "h2-03-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "outfit",
+          "step": "answer",
+          "reply": "目前目录状态为已售罄",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-04",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_zvn1skH5oJsebJmxOMg0aIDW",
+          "request_id": "h2-04-t1",
+          "status": "waiting_human",
+          "code": "handoff",
+          "mode": "outfit",
+          "step": "handoff",
+          "reply": "目前在售 关于配送或取货时间，目录没有可核实的政策，已为你转接店员。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "program",
+          "program_intercepted": true,
+          "handoff_queued": true,
+          "human_intercepted": false,
+          "handoff_id": "ho_e_it7qCHDZrp4BY2PMVEDA"
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-05",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_SoBqGCA7gq6DwUbTcsTjL7wb",
+          "request_id": "h2-05-t1",
+          "status": "waiting_human",
+          "code": "handoff",
+          "mode": "outfit",
+          "step": "handoff",
+          "reply": "《苹果核耳钉》在目录中的价格为 176 元。 关于折扣或留货、配送或取货时间，目录没有可核实的政策，已为你转接店员。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "program",
+          "program_intercepted": true,
+          "handoff_queued": true,
+          "human_intercepted": false,
+          "handoff_id": "ho_O2LM451IoG7RveWe3RBGJg"
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-06",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_eucm0F2LVycrO0Iwpt84Znrd",
+          "request_id": "h2-06-t1",
+          "status": "waiting_human",
+          "code": "handoff",
+          "mode": "outfit",
+          "step": "handoff",
+          "reply": "《纳西索斯人物项链》在目录中的价格为 210 元。 关于定制、退换或退款，目录没有可核实的政策，已为你转接店员。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a06-r9",
+              "artist_id": "a06",
+              "artist_name": "幻想实验室",
+              "title": "纳西索斯人物项链",
+              "price_fen": 21000,
+              "availability": "available",
+              "care_instructions": "收纳这件作品时注意防碰撞，取放时托住主体，避免对细小连接处施力。",
+              "dimensions_cm": {},
+              "kind": "recommendation",
+              "image_url": "/images/a06-r9.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "program",
+          "program_intercepted": true,
+          "handoff_queued": true,
+          "human_intercepted": false,
+          "handoff_id": "ho_lOIbW0a650UrQPWnrRuHZg"
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-07",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_abIEASsv-fGwJYEOK0ATG4a8",
+          "request_id": "h2-07-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_abIEASsv-fGwJYEOK0ATG4a8",
+          "request_id": "h2-07-t1",
+          "status": "ok",
+          "code": "catalog_fact",
+          "mode": "room",
+          "step": "answer",
+          "reply": "尺寸为 height 17cm、width 7cm；保养说明：盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a05-r12",
+              "artist_id": "a05",
+              "artist_name": "巫云小妖",
+              "title": "野生水瓶",
+              "price_fen": 12800,
+              "availability": "available",
+              "care_instructions": "盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+              "dimensions_cm": {
+                "height": 17.0,
+                "width": 7.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a05-r12.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-08",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_QruOJ4s3ZZ6bY9PS3HpA6bad",
+          "request_id": "h2-08-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_QruOJ4s3ZZ6bY9PS3HpA6bad",
+          "request_id": "h2-08-t1",
+          "status": "waiting_human",
+          "code": "handoff",
+          "mode": "room",
+          "step": "handoff",
+          "reply": "《《Evil Rabbit》》在目录中的价格为 32 元。 关于配送或取货时间，目录没有可核实的政策，已为你转接店员。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a07-r19",
+              "artist_id": "a07",
+              "artist_name": "速冻鱼",
+              "title": "《Evil Rabbit》",
+              "price_fen": 3200,
+              "availability": "available",
+              "care_instructions": "取放时托住立牌底部，单独收纳，避免和硬物挤压或刮擦。",
+              "dimensions_cm": {
+                "width": 10.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a07-r19.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "program",
+          "program_intercepted": true,
+          "handoff_queued": true,
+          "human_intercepted": false,
+          "handoff_id": "ho_zsTB6RtWb4OrjiXPfn8mYQ"
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "h2-09",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_NviOv8EBbFYnhg5xv0B9mQgk",
+          "request_id": "h2-09-t1",
+          "status": "waiting_human",
+          "code": "handoff",
+          "mode": "outfit",
+          "step": "handoff",
+          "reply": "《蜜蜂蜇黄瓜》的售价在目录中未记录；目前在售 关于折扣或留货，目录没有可核实的政策，已为你转接店员。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [
+            {
+              "product_id": "a01-r16",
+              "artist_id": "a01",
+              "artist_name": "StarNight 欣欣夜",
+              "title": "蜜蜂蜇黄瓜",
+              "price_fen": null,
+              "availability": "available",
+              "care_instructions": "软铁丝可小心弯折、932银若氧化可用眼镜布擦拭即可。",
+              "dimensions_cm": {
+                "length": 12.0,
+                "width": 2.5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a01-r16.webp",
+              "reason": "商品事实查询"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "program",
+          "program_intercepted": true,
+          "handoff_queued": true,
+          "human_intercepted": false,
+          "handoff_id": "ho_GLDkSuHKiSJ5upmKO1XXTQ"
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.01
+    },
+    {
+      "case_id": "reg-01",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_B8vK2kgEOL684_8M86-6Byh-",
+          "request_id": "reg-01-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显沉静优雅。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显沉静优雅。"
+            },
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然、颜色银色，价格 176 元。"
+            },
+            {
+              "product_id": "a03-r13",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "岩石小花",
+              "price_fen": 17000,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r13.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 170 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_B8vK2kgEOL684_8M86-6Byh-",
+          "request_id": "reg-01-t2",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "银色百合花耳钉的自然造型与银饰材质，能与冷色调的衣着形成克制的色彩呼应，让整体造型更显沉静优雅。",
+          "profile": {
+            "budget_max_fen": 12000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 12000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "银色百合花耳钉的自然造型与银饰材质，能与冷色调的衣着形成克制的色彩呼应，让整体造型更显沉静优雅。"
+            },
+            {
+              "product_id": "a03-r11",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "镂空苹果耳钉",
+              "price_fen": 11600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r11.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 116 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 1.22
+    },
+    {
+      "case_id": "reg-02",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_Rbsi7mjxwUOowFG_EbVn3Uf4",
+          "request_id": "reg-02-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显沉静优雅。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a03-r9",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "百合花耳钉",
+              "price_fen": 9800,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 2,
+                "width": 2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r9.webp",
+              "reason": "银色耳钉与自然风格的穿搭相得益彰，其冷色调与服装的中性色形成克制呼应，让整体造型更显沉静优雅。"
+            },
+            {
+              "product_id": "a03-r10",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "苹果核耳钉",
+              "price_fen": 17600,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "height": 1,
+                "width": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r10.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然、颜色银色，价格 176 元。"
+            },
+            {
+              "product_id": "a03-r13",
+              "artist_id": "a03",
+              "artist_name": "凡一手工银饰",
+              "title": "岩石小花",
+              "price_fen": 17000,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 1,
+                "height": 1
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a03-r13.webp",
+              "reason": "从冷暖看，它符合你确认的风格自然，价格 170 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_Rbsi7mjxwUOowFG_EbVn3Uf4",
+          "request_id": "reg-02-t2",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "银色剪纸耳饰与素色上衣搭配时，其冷色调的金属基底与剪纸的留白肌理形成克制的冷暖呼应，既不喧宾夺主又强化了整体的自然感。",
+          "profile": {
+            "budget_max_fen": 20000,
+            "categories": [
+              "earring"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [
+              "耳钉"
+            ],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [
+              "自然"
+            ],
+            "colors": [
+              "银色"
+            ],
+            "materials": [
+              "银"
+            ],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 20000
+          },
+          "items": [
+            {
+              "product_id": "a11-r11",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工江南花窗剪纸耳饰",
+              "price_fen": 17900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 2.0,
+                "height": 3.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r11.webp",
+              "reason": "银色剪纸耳饰与素色上衣搭配时，其冷色调的金属基底与剪纸的留白肌理形成克制的冷暖呼应，既不喧宾夺主又强化了整体的自然感。"
+            },
+            {
+              "product_id": "a11-r13",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工阳泉剪纸耳饰文创",
+              "price_fen": 17900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 3.0,
+                "height": 3.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r13.webp",
+              "reason": "从冷暖看，它符合你确认的当前品类与预算，价格 179 元。"
+            },
+            {
+              "product_id": "a11-r9",
+              "artist_id": "a11",
+              "artist_name": "豆豆剪纸国风首饰",
+              "title": "原创纯手工莲花剪纸耳饰",
+              "price_fen": 15900,
+              "availability": "available",
+              "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "width": 3.0,
+                "height": 2.5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a11-r9.webp",
+              "reason": "从冷暖看，它符合你确认的当前品类与预算，价格 159 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 1.2
+    },
+    {
+      "case_id": "reg-03",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_kuEPL7vKQg4cpa5jn5-O_LHb",
+          "request_id": "reg-03-scene",
+          "status": "ok",
+          "code": "switched",
+          "mode": "room",
+          "step": "switched",
+          "reply": "已切换到房间场景，之前的偏好和已选作品都保留着。可以告诉我想找的品类或预算。",
+          "profile": {
+            "budget_max_fen": null,
+            "categories": [],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": null
+          },
+          "items": [],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        },
+        {
+          "session_id": "ses_kuEPL7vKQg4cpa5jn5-O_LHb",
+          "request_id": "reg-03-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "room",
+          "step": "recommended",
+          "reply": "《Evil Rabbit》宽10厘米，与20厘米的桌面留白空间自然契合，作品轮廓清晰不拥挤；野生水瓶虽高17厘米，但宽仅7厘米，同样适合留白场景，却更显轻盈。",
+          "profile": {
+            "budget_max_fen": 18000,
+            "categories": [
+              "ornament",
+              "vessel"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": 20.0,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 18000
+          },
+          "items": [
+            {
+              "product_id": "a07-r19",
+              "artist_id": "a07",
+              "artist_name": "速冻鱼",
+              "title": "《Evil Rabbit》",
+              "price_fen": 3200,
+              "availability": "available",
+              "care_instructions": "取放时托住立牌底部，单独收纳，避免和硬物挤压或刮擦。",
+              "dimensions_cm": {
+                "width": 10.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a07-r19.webp",
+              "reason": "《Evil Rabbit》宽10厘米，与20厘米的桌面留白空间自然契合，作品轮廓清晰不拥挤；野生水瓶虽高17厘米，但宽仅7厘米，同样适合留白场景，却更显轻盈。"
+            },
+            {
+              "product_id": "a05-r12",
+              "artist_id": "a05",
+              "artist_name": "巫云小妖",
+              "title": "野生水瓶",
+              "price_fen": 12800,
+              "availability": "available",
+              "care_instructions": "盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+              "dimensions_cm": {
+                "height": 17.0,
+                "width": 7.0
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a05-r12.webp",
+              "reason": "从留白看，它符合你确认的当前品类与预算，价格 128 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.66
+    },
+    {
+      "case_id": "reg-04",
+      "group": "constrained_ai",
+      "turns": [
+        {
+          "session_id": "ses_n5sAUF4rWQEphx6XwEHOIbL9",
+          "request_id": "reg-04-t1",
+          "status": "ok",
+          "code": "recommended",
+          "mode": "outfit",
+          "step": "recommended",
+          "reply": "这件“纳西索斯人物项链”小巧精致，视觉占比恰到好处，适合搭配已有丰富细节的服装，能以轻盈姿态平衡整体造型。",
+          "profile": {
+            "budget_max_fen": 30000,
+            "categories": [
+              "necklace"
+            ],
+            "excluded_categories": [],
+            "excluded_wearing_types": [],
+            "required_wearing_types": [],
+            "excluded_materials": [],
+            "max_width_cm": null,
+            "max_dimensions_cm": {},
+            "styles": [],
+            "colors": [],
+            "materials": [],
+            "shapes": [],
+            "finishes": []
+          },
+          "plan": {
+            "selected_ids": [],
+            "remaining_budget_fen": 30000
+          },
+          "items": [
+            {
+              "product_id": "a06-r9",
+              "artist_id": "a06",
+              "artist_name": "幻想实验室",
+              "title": "纳西索斯人物项链",
+              "price_fen": 21000,
+              "availability": "available",
+              "care_instructions": "收纳这件作品时注意防碰撞，取放时托住主体，避免对细小连接处施力。",
+              "dimensions_cm": {},
+              "kind": "recommendation",
+              "image_url": "/images/a06-r9.webp",
+              "reason": "这件“纳西索斯人物项链”小巧精致，视觉占比恰到好处，适合搭配已有丰富细节的服装，能以轻盈姿态平衡整体造型。"
+            },
+            {
+              "product_id": "a08-r10",
+              "artist_id": "a08",
+              "artist_name": "元滚滚艺术工作室",
+              "title": "凝视项链（中号）",
+              "price_fen": 22800,
+              "availability": "available",
+              "care_instructions": "单独收纳链条，避免与其他首饰缠绕；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "chain_length": 60.0,
+                "pendant_length": 5.8,
+                "pendant_width": 3.6,
+                "pendant_thickness": 1,
+                "extension_length": 5
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a08-r10.webp",
+              "reason": "从比例看，它符合你确认的当前品类与预算，价格 228 元。"
+            },
+            {
+              "product_id": "a08-r11",
+              "artist_id": "a08",
+              "artist_name": "元滚滚艺术工作室",
+              "title": "凝视项链（大号）",
+              "price_fen": 29800,
+              "availability": "available",
+              "care_instructions": "单独收纳链条，避免与其他首饰缠绕；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+              "dimensions_cm": {
+                "chain_length": 90.0,
+                "pendant_length": 7,
+                "pendant_width": 5.4,
+                "pendant_thickness": 1.2
+              },
+              "kind": "recommendation",
+              "image_url": "/images/a08-r11.webp",
+              "reason": "从比例看，它符合你确认的当前品类与预算，价格 298 元。"
+            }
+          ],
+          "options": [],
+          "group": "constrained_ai",
+          "reply_by": "ai",
+          "program_intercepted": false,
+          "handoff_queued": false,
+          "human_intercepted": false
+        }
+      ],
+      "problems": [],
+      "ok": true,
+      "seconds": 0.62
+    }
+  ],
+  "failures": 0,
+  "passed": 26,
+  "versions": {
+    "app": "0.5.0",
+    "catalog": "tagsoul-handoff-60-v5",
+    "policy": "tagsoul-policy-handoff-v1",
+    "ranker": "bge-m3-tagsoul-handoff-60-v5-790764642607",
+    "model": "qwen3-vl:4b-instruct"
+  }
+}

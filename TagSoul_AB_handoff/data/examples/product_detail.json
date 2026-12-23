@@ -1,0 +1,33 @@
+{
+  "product_id": "a03-r9",
+  "artist_id": "a03",
+  "title": "百合花耳钉",
+  "category": "earring",
+  "scenes": [
+    "outfit"
+  ],
+  "price_fen": 9800,
+  "availability": "available",
+  "description": "百合花耳钉，925银，失蜡铸造",
+  "colors": [
+    "银色"
+  ],
+  "materials": [
+    "925银"
+  ],
+  "shapes": [
+    "花形"
+  ],
+  "styles": [
+    "自然",
+    "花卉"
+  ],
+  "finishes": [],
+  "dimensions_cm": {
+    "height": 2,
+    "width": 2
+  },
+  "wearing_type": "耳钉",
+  "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+  "image_url": "/images/a03-r9.webp"
+}

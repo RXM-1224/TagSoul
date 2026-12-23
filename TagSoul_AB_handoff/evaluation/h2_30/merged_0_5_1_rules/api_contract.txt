@@ -1,0 +1,9 @@
+[PASS] capabilities: {"app_version": "0.5.1", "model": "qwen3-vl:4b-instruct", "ranker": "rules-v1", "group_scope": "session"}
+[PASS] catalog-and-images: 60 products, image 200
+[PASS] group-override-without-token: 403
+[PASS] staff-queue-requires-token: 
+[PASS] logs-require-token: 
+[PASS] invalid-payload-422: 422
+[PASS] image-size-limit: 413
+[PASS] session-visitor-isolation: 
+8/8 passed

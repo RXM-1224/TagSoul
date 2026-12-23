@@ -1,0 +1,11 @@
+{
+  "source": "simulated_api_smoke",
+  "product_id": "a03-r9",
+  "topics": [
+    "delivery"
+  ],
+  "queued": true,
+  "same_session_reply": true,
+  "duplicate_reply_accepted_idempotently": true,
+  "staff_alias_hidden": true
+}

@@ -1,0 +1,17 @@
+TagSoul 前端交付包
+
+构建时间：2026-12-14 14:50 +08:00
+打包时间：2026-12-14 14:50 +08:00
+Node：v26.13.1
+构建命令：tsc -p tsconfig.app.json --noEmit && vite build
+后端契约：0.5.4 / tagsoul-handoff-60-v5
+用途：A 在自己电脑上运行，连接本机 0.5.4 后端做联调测试
+
+说明：
+- dist/images 未打包，作品图由后端 /images 提供；
+- 包内是生产构建，不需要 npm install；
+- 如果改了源码，需要 B 重新构建后重发。
+
+A 侧本地补丁（2026-12-14）：
+- dist 增加 history 恢复并恢复 footer 店员入口，脚本缓存键 ?v=handoff1；
+- 源码同步补丁见 LOCAL_PATCHES.md；不属于 B 的原始 14:50 构建。

@@ -1,0 +1,18 @@
+{
+  "session_id": "s-001",
+  "request_id": "r-003",
+  "status": "waiting_human",
+  "mode": "outfit",
+  "step": "recommend",
+  "reply": "到货日期需要请店员确认。",
+  "profile": {
+    "budget_max_fen": 12000
+  },
+  "plan": {
+    "selected_ids": [],
+    "remaining_budget_fen": 12000
+  },
+  "items": [],
+  "options": [],
+  "handoff_id": "example-handoff-001"
+}

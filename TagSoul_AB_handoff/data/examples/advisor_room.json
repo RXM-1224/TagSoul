@@ -1,0 +1,32 @@
+{
+  "session_id": "s-002",
+  "request_id": "r-002",
+  "status": "ok",
+  "mode": "room",
+  "step": "recommend",
+  "reply": "黑白瓶身可作为书桌一角的小焦点，瓶宽为 7 厘米。",
+  "profile": {
+    "budget_max_fen": 18000,
+    "colors": [
+      "黑色",
+      "白色"
+    ],
+    "max_width_cm": 20
+  },
+  "plan": {
+    "selected_ids": [],
+    "remaining_budget_fen": 18000
+  },
+  "items": [
+    {
+      "product_id": "a05-r12",
+      "artist_id": "a05",
+      "price_fen": 12800,
+      "care_instructions": "盛放清水后倒空并晾干，取放时托住瓶身，避免碰撞。",
+      "kind": "match",
+      "image_url": "/images/a05-r12.webp",
+      "reason": "黑白瓶身可作为书桌一角的小焦点，瓶宽为 7 厘米。"
+    }
+  ],
+  "options": []
+}

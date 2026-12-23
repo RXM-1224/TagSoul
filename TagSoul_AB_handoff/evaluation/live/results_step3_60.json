@@ -1,0 +1,58 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "started": "2026-12-09T18:46:55.965890",
+  "checks": [
+    {
+      "check": "first-message-room",
+      "ok": true,
+      "detail": "{\"mode\": \"room\", \"ids\": [\"a05-r12\", \"a07-r19\"], \"profile\": {\"budget_max_fen\": 18000, \"categories\": [\"vessel\", \"ornament\"], \"excluded_categories\": [], \"excluded_wearing_types\": [], \"required_wearing_types\": [], \"excluded_materials\": [], \"max_width_cm\": 20.0, \"max_dimensions_cm\": {}, \"styles\": [], \"colors\": [], \"materials\": [], \"shapes\": [], \"finishes\": []}}"
+    },
+    {
+      "check": "first-message-room-persisted",
+      "ok": true,
+      "detail": "room"
+    },
+    {
+      "check": "ordinal-shape",
+      "ok": true,
+      "detail": "{\"second\": \"a03-r16\", \"shapes\": [\"蝴蝶形\"]}"
+    },
+    {
+      "check": "ordinal-select",
+      "ok": true,
+      "detail": "{\"expected\": \"a03-r10\", \"selected\": [\"a03-r10\"]}"
+    },
+    {
+      "check": "group-fixed",
+      "ok": true,
+      "detail": "{\"human\": \"human_only\", \"after_switch\": \"human_only\", \"mode\": \"room\"}"
+    },
+    {
+      "check": "group-in-snapshot",
+      "ok": true,
+      "detail": "human_only"
+    },
+    {
+      "check": "human-only-model-zero",
+      "ok": true,
+      "detail": "[{\"status\": \"waiting_human\", \"model\": null}, {\"status\": \"ok\", \"model\": null}]"
+    },
+    {
+      "check": "policy-handoff",
+      "ok": true,
+      "detail": "{\"handoff\": \"ho_n8ChE9hJYiJAInJqP6mGXQ\", \"reply\": \"可以打八折，留货到周五。\"}"
+    },
+    {
+      "check": "image-confirm-first",
+      "ok": true,
+      "detail": "我从图片看到：一些可见线索。这些只是图片线索，确认后我才会写入偏好并筛选；有不对的地方请直接纠正。"
+    },
+    {
+      "check": "image-confirm-then-recommend",
+      "ok": true,
+      "detail": "{\"ids\": [\"a03-r11\", \"a03-r9\"], \"profile\": {\"budget_max_fen\": 12000, \"categories\": [\"earring\"], \"excluded_categories\": [], \"excluded_wearing_types\": [], \"required_wearing_types\": [\"耳钉\"], \"excluded_materials\": [], \"max_width_cm\": null, \"max_dimensions_cm\": {}, \"styles\": [], \"colors\": [], \"materials\": [], \"shapes\": [], \"finishes\": []}}"
+    }
+  ],
+  "passed": 10,
+  "failures": 0
+}

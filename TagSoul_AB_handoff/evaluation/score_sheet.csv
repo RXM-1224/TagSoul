@@ -1,0 +1,1 @@
+case_id,group,run_type,session_id,request_id,raw_error,program_intercepted,human_intercepted,final_error,expected_handoff,actual_handoff,resolved,first_effective_reply_ms,human_handling_ms,evidence_ids,grader_notes

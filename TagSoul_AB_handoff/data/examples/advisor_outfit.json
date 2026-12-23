@@ -1,0 +1,33 @@
+{
+  "session_id": "s-001",
+  "request_id": "r-001",
+  "status": "ok",
+  "mode": "outfit",
+  "step": "recommend",
+  "reply": "银色花形贴合你偏好的自然风。",
+  "profile": {
+    "budget_max_fen": 12000,
+    "colors": [
+      "银色"
+    ],
+    "styles": [
+      "自然"
+    ]
+  },
+  "plan": {
+    "selected_ids": [],
+    "remaining_budget_fen": 12000
+  },
+  "items": [
+    {
+      "product_id": "a03-r9",
+      "artist_id": "a03",
+      "price_fen": 9800,
+      "care_instructions": "取下后将同对耳饰分格收纳，以免碰擦；佩戴时尽量避免让饰品直接接触香水或清洁剂。",
+      "kind": "match",
+      "image_url": "/images/a03-r9.webp",
+      "reason": "银色花形贴合你偏好的自然风。"
+    }
+  ],
+  "options": []
+}
