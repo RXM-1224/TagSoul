@@ -1,6 +1,16 @@
+<p align="center">
+  <img src="assets/tagsoul-logo.jpg" alt="TagSoul Logo" width="240" />
+</p>
+
 # TagSoul 项目（A 后端 + B 前端）
 
 一个可以直接跑的整站演示：60 件作品、12 位作者、真实模型顾问、店员转接和演示结账。
+
+## 项目海报
+
+[![TagSoul Poster](assets/tagsoul-poster.png)](assets/tagsoul-poster.pdf)
+
+> 点击海报可查看高清原版 PDF：[assets/tagsoul-poster.pdf](assets/tagsoul-poster.pdf)
 
 ## 目录
 
